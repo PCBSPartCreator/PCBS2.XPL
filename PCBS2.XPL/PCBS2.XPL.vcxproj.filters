@@ -30,19 +30,34 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="logger.h">
-      <Filter>Headerdateien</Filter>
-    </ClInclude>
-    <ClInclude Include="il2cpp.h">
-      <Filter>Headerdateien</Filter>
-    </ClInclude>
-    <ClInclude Include="hooks.h">
+    <ClInclude Include="addons.h">
       <Filter>Headerdateien</Filter>
     </ClInclude>
     <ClInclude Include="config.h">
       <Filter>Headerdateien</Filter>
     </ClInclude>
-    <ClInclude Include="resource.h">
+    <ClInclude Include="hooking.h">
+      <Filter>Headerdateien</Filter>
+    </ClInclude>
+    <ClInclude Include="il2cpp.h">
+      <Filter>Headerdateien</Filter>
+    </ClInclude>
+    <ClInclude Include="logger.h">
+      <Filter>Headerdateien</Filter>
+    </ClInclude>
+    <ClInclude Include="menuText.h">
+      <Filter>Headerdateien</Filter>
+    </ClInclude>
+    <ClInclude Include="partloader.h">
+      <Filter>Headerdateien</Filter>
+    </ClInclude>
+    <ClInclude Include="pathutil.h">
+      <Filter>Headerdateien</Filter>
+    </ClInclude>
+    <ClInclude Include="savefix.h">
+      <Filter>Headerdateien</Filter>
+    </ClInclude>
+    <ClInclude Include="version.h">
       <Filter>Headerdateien</Filter>
     </ClInclude>
     <ClInclude Include="..\third_party\minhook\include\MinHook.h">
@@ -54,39 +69,48 @@
     <ClInclude Include="..\third_party\minhook\src\trampoline.h">
       <Filter>third_party\minhook\src</Filter>
     </ClInclude>
-    <ClInclude Include="..\third_party\minhook\src\hde\hde32.h">
-      <Filter>third_party\minhook\src\hde</Filter>
-    </ClInclude>
     <ClInclude Include="..\third_party\minhook\src\hde\hde64.h">
       <Filter>third_party\minhook\src\hde</Filter>
     </ClInclude>
     <ClInclude Include="..\third_party\minhook\src\hde\pstdint.h">
       <Filter>third_party\minhook\src\hde</Filter>
     </ClInclude>
-    <ClInclude Include="..\third_party\minhook\src\hde\table32.h">
-      <Filter>third_party\minhook\src\hde</Filter>
-    </ClInclude>
     <ClInclude Include="..\third_party\minhook\src\hde\table64.h">
       <Filter>third_party\minhook\src\hde</Filter>
     </ClInclude>
-    <ClInclude Include="menuText.h">
-      <Filter>Headerdateien</Filter>
-    </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="logger.cpp">
+    <ClCompile Include="addons.cpp">
+      <Filter>Quelldateien</Filter>
+    </ClCompile>
+    <ClCompile Include="config.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
     <ClCompile Include="dllmain.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
+    <ClCompile Include="hooking.cpp">
+      <Filter>Quelldateien</Filter>
+    </ClCompile>
     <ClCompile Include="il2cpp.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
-    <ClCompile Include="hooks.cpp">
+    <ClCompile Include="logger.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
-    <ClCompile Include="config.cpp">
+    <ClCompile Include="menuText.cpp">
+      <Filter>Quelldateien</Filter>
+    </ClCompile>
+    <ClCompile Include="partloader.cpp">
+      <Filter>Quelldateien</Filter>
+    </ClCompile>
+    <ClCompile Include="pathutil.cpp">
+      <Filter>Quelldateien</Filter>
+    </ClCompile>
+    <ClCompile Include="proxy.cpp">
+      <Filter>Quelldateien</Filter>
+    </ClCompile>
+    <ClCompile Include="savefix.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
     <ClCompile Include="..\third_party\minhook\src\buffer.c">
@@ -98,14 +122,8 @@
     <ClCompile Include="..\third_party\minhook\src\trampoline.c">
       <Filter>third_party\minhook\src</Filter>
     </ClCompile>
-    <ClCompile Include="..\third_party\minhook\src\hde\hde32.c">
-      <Filter>third_party\minhook\src\hde</Filter>
-    </ClCompile>
     <ClCompile Include="..\third_party\minhook\src\hde\hde64.c">
       <Filter>third_party\minhook\src\hde</Filter>
-    </ClCompile>
-    <ClCompile Include="menuText.cpp">
-      <Filter>Quelldateien</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

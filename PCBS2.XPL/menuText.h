@@ -1,5 +1,5 @@
 #pragma once
 
-// Installs the fixed main-menu version text prefix hook.
-// Returns true when the hook was installed, false when skipped/failed.
+// Prefixes the main-menu version text with the XPL version.
+// False when skipped or failed; never fatal.
 bool VersionTextHook_Install();
